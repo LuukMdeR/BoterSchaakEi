@@ -23,10 +23,13 @@ name:               boter-schaak-ei
 version:            0.1.0.0
 
 -- A short (one-line) description of the package.
-synopsis:           See github
+-- synopsis:
 
 -- A longer description of the package.
 -- description:
+
+-- URL for the project homepage or repository.
+homepage:           https://github.com/LuukMdeR/BoterSchaakEi
 
 -- The license under which the package is released.
 license:            MIT
