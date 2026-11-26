@@ -1,23 +1,17 @@
-module Pieces where
-
-import Board
+module Pieces (
+        Color(..),
+        PieceType(..),
+        Piece(..)
+    ) where
+import Board (BoardCoordinate)
 
 data Color = White | Black
 
-data Pawn
-    = PawnDetails PieceDetails
+data PieceType = Pawn | Rook | Knight | Bishop
 
-data Rook
-    = RookDetails PieceDetails
-
-data Knight
-    = KnightDetails PieceDetails
-
-data Bishop
-    = BishopDetails PieceDetails
-
-data PieceDetails 
-    = PieceDetails {
-        color    :: Color,
+data Piece
+    = Piece {
+        color :: Color,
+        pieceType :: PieceType,
         position :: BoardCoordinate
     }

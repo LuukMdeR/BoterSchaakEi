@@ -1,4 +1,5 @@
 module Board where
+import Pieces
 
 data BoardVerticalCoordinate   = First | Second | Third
 
@@ -12,4 +13,7 @@ data BoardCoordinate
         }
     | OffBoard
 
-data Turn = White | Black
+data Turn 
+    = Turn {
+        color :: Color
+    }
