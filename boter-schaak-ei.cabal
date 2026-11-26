@@ -74,7 +74,13 @@ executable boter-schaak-ei
     build-depends:    base ^>=4.20.2.0
 
     -- Directories containing source files.
-    hs-source-dirs:   app
+    hs-source-dirs:   app, src
+
+    other-modules:    Board,
+                      Move,
+                      BoardState,
+                      Core,
+                      Pieces
 
     -- Base language which the package is written in.
     default-language: Haskell2010

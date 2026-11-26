@@ -37,10 +37,10 @@ version = Version [0,1,0,0] []
 
 -- |The content of the @synopsis@ field of the package's Cabal file.
 synopsis :: String
-synopsis = "See github"
+synopsis = ""
 -- |The content of the @copyright@ field of the package's Cabal file.
 copyright :: String
 copyright = ""
 -- |The content of the @homepage@ field of the package's Cabal file.
 homepage :: String
-homepage = ""
+homepage = "https://github.com/LuukMdeR/BoterSchaakEi"
