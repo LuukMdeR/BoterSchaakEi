@@ -8,6 +8,6 @@ a.out
 .idea/
 dist/
 out/
-dist-newstyle
+dist-newstyle/
 *~
 \#*\#
