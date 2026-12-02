@@ -24,7 +24,9 @@ The rules are quite simple:
 This project will provide a model, like in a MVC, that models the game of Tick Check Toe, so that you could incorporate it into your own frontend. Also will this project provide a example frontend to base your own on.
 
 ## Technical details
-The model will be build in F#, with a functional core/imperative shell architecture.
+The model will be build in Haskell, with a functional core/imperative shell architecture
+### CI/CD structure
+none so far
 
 # AI disclaimer
 As of now, no AI has been used in the making of this project
